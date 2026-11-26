@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget Planner</title>
+<meta name="description" content="HomeLedger is a free, offline household budget planner: see where the money goes, build a monthly plan, compare family templates and save more.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-name">HomeLedger</span>
+      <span class="brand-tag">household budget planner</span>
+    </a>
+    <nav class="mainnav" aria-label="Main navigation">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/planner" data-nav="planner">Planner</a>
+      <a href="#/templates" data-nav="templates">Templates</a>
+      <a href="#/tips" data-nav="tips">Saving tips</a>
+      <a href="#/about" data-nav="about">About &amp; method</a>
+    </nav>
+  </div>
+</header>
+
+<main id="view" class="wrap" aria-live="polite"></main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p><strong>HomeLedger</strong> — a free offline planner for household money. No account, no tracking, nothing leaves your browser: every figure you type stays on your device.</p>
+    <p class="footer-links">
+      <a href="#/planner">Build your plan</a> ·
+      <a href="#/templates">Copy a template</a> ·
+      <a href="#/tips">Saving tips</a> ·
+      <a href="#/about">How the numbers are made</a>
+    </p>
+    <p class="muted">Example figures are illustrations for a typical family, not financial advice. See <a href="#/about">About &amp; method</a> for sources and limits.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
